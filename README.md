@@ -8,6 +8,7 @@ This template provides a minimal setup for running React with Vite, featuring ho
 - React  
 - TypeScript  
 - Tailwind CSS  
+- shadcn/ui  
 
 ## Getting Started
 

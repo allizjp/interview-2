@@ -10,8 +10,9 @@ function App() {
           <ul className="list-none p-0 font-semibold">
             <li>Vite</li>
             <li>React</li>
-            <li>Typescript</li>
+            <li>TypeScript</li>
             <li>Tailwind CSS</li>
+            <li>shadcn/ui</li>
           </ul>
         </section>
         <hr />
